@@ -1,8 +1,10 @@
 *This project has been created as part of the 42 curriculum by pecastro, ebara.*
 
-# webserv ![CI](https://github.com/casgomp/webserv/actions/workflows/ci.yml/badge.svg)
+# HTTP Amigos Webserver ![CI](https://github.com/casgomp/webserv/actions/workflows/ci.yml/badge.svg)
 
 An HTTP/1.1 server written in C++98, built around a single `epoll` event loop.
+
+<img width="1086" height="196" alt="image" src="https://github.com/user-attachments/assets/7357dec4-51e6-45e2-a615-8b5df7b08008" />
 
 ## Description
 
