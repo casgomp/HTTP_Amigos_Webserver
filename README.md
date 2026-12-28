@@ -1,6 +1,6 @@
 *This project has been created as part of the 42 curriculum by pecastro, ebara.*
 
-# webserv
+# webserv ![CI](https://github.com/casgomp/webserv/actions/workflows/ci.yml/badge.svg)
 
 An HTTP/1.1 server written in C++98, built around a single `epoll` event loop.
 
